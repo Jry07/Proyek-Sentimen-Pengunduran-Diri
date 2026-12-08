@@ -2,6 +2,8 @@
 
 Proyek klasifikasi sentimen komentar/tweet berbahasa Indonesia dari platform X (Twitter) ke dalam 3 kelas: **Positif**, **Netral**, dan **Negatif**. Model dibangun dari nol menggunakan **Bidirectional LSTM (BiLSTM)** dengan TensorFlow/Keras, lalu dibuat demo web interaktif menggunakan **Gradio**.
 
+## Link Akses Model (Google Collab)
+https://colab.research.google.com/drive/16LEpfldhpG3eJR2qdf3qxAEC6pc0BTft
 ---
 
 ## 📌 Fitur Utama
